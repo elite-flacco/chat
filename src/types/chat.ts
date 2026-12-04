@@ -14,14 +14,14 @@ export interface Model {
 }
 
 export const AVAILABLE_MODELS: Model[] = [
-  { provider: 'openai', name: 'gpt-4o', displayName: 'GPT-4o' },
-  { provider: 'openai', name: 'gpt-4o-mini', displayName: 'GPT-4o mini' },
-  { provider: 'openai', name: 'gpt-5', displayName: 'GPT-5' },
-  { provider: 'openai', name: 'gpt-5-mini', displayName: 'GPT-5 mini' },
+  { provider: 'openai', name: 'gpt-6.2-sol', displayName: 'GPT-6.2 Sol' },
+  { provider: 'openai', name: 'gpt-6-luna', displayName: 'GPT-6 Luna' },
+  { provider: 'openai', name: 'gpt-6.1-sol', displayName: 'GPT-6.1 Sol' },
+  { provider: 'openai', name: 'gpt-6.1-terra', displayName: 'GPT-6.1 Terra' },
   {
     provider: 'anthropic',
-    name: 'claude-sonnet-4-20250514',
-    displayName: 'Claude 4 Sonnet',
+    name: 'claude-sonnet-5-5',
+    displayName: 'Claude Sonnet 5.5',
   },
 ];
 

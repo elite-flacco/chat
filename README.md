@@ -225,3 +225,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Next.js](https://nextjs.org/) for the amazing framework
 - [Vercel](https://vercel.com/) for hosting and deployment
 - All the open source contributors who make this possible
+
+## Model retirement migration (December 2026)
+
+The model selector offers GPT-6.2 Sol, GPT-6 Luna, GPT-6.1 Sol, GPT-6.1 Terra, and Claude Sonnet 5.5. Selection is sent with each request; no model environment variable is required.
