@@ -19,6 +19,9 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
+      - name: Reject unpinned Claude action
+        run: bash .github/scripts/check-claude-action-pin.sh
+
       - name: Setup Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v4
         with:
@@ -36,6 +39,9 @@ jobs:
 
       - name: Check code formatting
         run: npm run format:check
+
+      - name: Run knip
+        run: npm run knip
 
       - name: Run tests
         run: npm run test:coverage
