@@ -96,6 +96,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to start c
 - `npm run test:watch` - Run tests in watch mode
 - `npm run test:coverage` - Run tests with coverage
 - `npm run typecheck` - Run TypeScript type checking
+- `npm run knip` - Check for unused dependencies
 
 ## 🧪 Testing
 
@@ -118,7 +119,7 @@ npm run test:coverage
 ├── .claude/           # Claude Code commands and configuration
 │   └── commands/      # Custom slash commands (/update-changelog, /update-readme)
 ├── .github/           # GitHub workflows and dependabot config
-│   └── workflows/     # CI/CD workflows (ci, auto-merge, changelogbot, cc-assistant, cc-auto-review)
+│   └── workflows/     # CI/CD workflows (ci, auto-merge, cc-assistant, cc-auto-review)
 ├── .husky/            # Git hooks configuration
 ├── .next/             # Next.js build output
 ├── public/            # Static assets
